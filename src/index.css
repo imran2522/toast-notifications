@@ -1,0 +1,109 @@
+:root {
+  --text: #4d5568;
+  --text-h: #11213b;
+  --text-muted: #6f7a8f;
+  --bg: #f6efe5;
+  --panel: rgba(255, 252, 247, 0.84);
+  --surface-soft: rgba(255, 255, 255, 0.72);
+  --surface-strong: rgba(17, 33, 59, 0.06);
+  --border: rgba(17, 33, 59, 0.12);
+  --accent: #e85d3b;
+  --accent-secondary: #ff9f5a;
+  --focus-ring: rgba(232, 93, 59, 0.24);
+  --shadow: 0 24px 60px rgba(154, 115, 86, 0.18);
+
+  --sans: 'Avenir Next', 'Segoe UI', sans-serif;
+  --heading: Georgia, 'Times New Roman', serif;
+  --mono: 'SFMono-Regular', Consolas, monospace;
+
+  font: 17px/1.5 var(--sans);
+  letter-spacing: 0.01em;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top, rgba(255, 198, 134, 0.42), transparent 30%),
+    linear-gradient(180deg, #fffaf2 0%, #f6efe5 52%, #f0e7da 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+body,
+button,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+strong {
+  color: var(--text-h);
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 700;
+  line-height: 0.96;
+}
+
+h1 {
+  font-size: clamp(3.4rem, 7vw, 5.8rem);
+}
+
+h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+}
+
+p {
+  margin: 0;
+}
+
+button,
+select {
+  color: inherit;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #c8d0df;
+    --text-h: #f7f2e8;
+    --text-muted: #98a2b5;
+    --bg: #0f1726;
+    --panel: rgba(18, 25, 39, 0.82);
+    --surface-soft: rgba(255, 255, 255, 0.05);
+    --surface-strong: rgba(255, 255, 255, 0.08);
+    --border: rgba(255, 255, 255, 0.1);
+    --shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
+    background:
+      radial-gradient(circle at top, rgba(232, 93, 59, 0.16), transparent 28%),
+      linear-gradient(180deg, #111827 0%, #0f1726 100%);
+  }
+
+  .toast-card {
+    background: rgba(18, 25, 39, 0.96);
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+
+  .toast-icon {
+    background: color-mix(in srgb, var(--toast-color) 18%, rgba(255, 255, 255, 0.06));
+  }
+}
